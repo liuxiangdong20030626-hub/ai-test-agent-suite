@@ -1,0 +1,23 @@
+{
+  "name": "login api",
+  "method": "POST",
+  "path": "/api/login",
+  "request": {
+    "username": "string",
+    "password": "string"
+  },
+  "responses": {
+    "200": {
+      "token": "string"
+    },
+    "400": {
+      "message": "validation error"
+    },
+    "401": {
+      "message": "invalid username or password"
+    },
+    "423": {
+      "message": "account locked"
+    }
+  }
+}

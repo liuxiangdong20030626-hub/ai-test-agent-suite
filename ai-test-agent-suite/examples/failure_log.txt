@@ -1,0 +1,4 @@
+[ERROR] POST /api/login
+status=500
+request={"username":"demo","password":""}
+trace=NullPointerException at LoginService.generateToken(LoginService.java:87)
